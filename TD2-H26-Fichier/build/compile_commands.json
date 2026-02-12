@@ -1,0 +1,20 @@
+[
+{
+  "directory": "/Users/brayanaquino/Desktop/TD2-H26-Fichier/build",
+  "command": "/usr/bin/c++  -isystem /Users/brayanaquino/Desktop/TD2-H26-Fichier/include -g -std=c++20 -arch arm64 -fsigned-char -Wall -Wextra -Wpedantic -Woverloaded-virtual -Wno-unknown-pragmas -Wno-enum-compare -Wshadow --coverage -o CMakeFiles/ProjetTD2.dir/bibliotheque_cours/bibliotheque_cours.cpp.o -c /Users/brayanaquino/Desktop/TD2-H26-Fichier/bibliotheque_cours/bibliotheque_cours.cpp",
+  "file": "/Users/brayanaquino/Desktop/TD2-H26-Fichier/bibliotheque_cours/bibliotheque_cours.cpp",
+  "output": "CMakeFiles/ProjetTD2.dir/bibliotheque_cours/bibliotheque_cours.cpp.o"
+},
+{
+  "directory": "/Users/brayanaquino/Desktop/TD2-H26-Fichier/build",
+  "command": "/usr/bin/c++  -isystem /Users/brayanaquino/Desktop/TD2-H26-Fichier/include -g -std=c++20 -arch arm64 -fsigned-char -Wall -Wextra -Wpedantic -Woverloaded-virtual -Wno-unknown-pragmas -Wno-enum-compare -Wshadow --coverage -o CMakeFiles/ProjetTD2.dir/bibliotheque_cours/verification_allocation.cpp.o -c /Users/brayanaquino/Desktop/TD2-H26-Fichier/bibliotheque_cours/verification_allocation.cpp",
+  "file": "/Users/brayanaquino/Desktop/TD2-H26-Fichier/bibliotheque_cours/verification_allocation.cpp",
+  "output": "CMakeFiles/ProjetTD2.dir/bibliotheque_cours/verification_allocation.cpp.o"
+},
+{
+  "directory": "/Users/brayanaquino/Desktop/TD2-H26-Fichier/build",
+  "command": "/usr/bin/c++  -isystem /Users/brayanaquino/Desktop/TD2-H26-Fichier/include -g -std=c++20 -arch arm64 -fsigned-char -Wall -Wextra -Wpedantic -Woverloaded-virtual -Wno-unknown-pragmas -Wno-enum-compare -Wshadow --coverage -o CMakeFiles/ProjetTD2.dir/main.cpp.o -c /Users/brayanaquino/Desktop/TD2-H26-Fichier/main.cpp",
+  "file": "/Users/brayanaquino/Desktop/TD2-H26-Fichier/main.cpp",
+  "output": "CMakeFiles/ProjetTD2.dir/main.cpp.o"
+}
+]
